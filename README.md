@@ -1,16 +1,16 @@
-# Murshid — Software Developer Portfolio
+# MURSHID — Full Stack Developer (.NET & C#) Portfolio
 
-Personal portfolio website of **Murshid**, Junior Software Developer specializing in **C#**, **ASP.NET Core**, **SQL Server**, custom **Point of Sale (POS) & Billing Systems**, and legacy `.NET` codebase modernization.
+Personal portfolio website of **Murshid**, Full Stack Developer (.NET & C#) specializing in **Accounting ERP**, **Inventory Management**, **Point of Sale (POS) Systems** (*Finac*, *FinacPOS*, *DigiMahall*), **Windows Forms (WinForms)**, **ASP.NET Core**, and **SQL Server (Local & Cloud Sync)**.
 
 ## 🌐 Live Website Links
 
-- **Vercel Live Demo:** [https://murshid-portfolio-three.vercel.app/](https://murshid-portfolio-three.vercel.app/)
 - **GitHub Pages:** [https://murshyd10.github.io/Portfolio/](https://murshyd10.github.io/Portfolio/)
+- **Vercel Live Demo:** [https://murshid-portfolio-three.vercel.app/](https://murshid-portfolio-three.vercel.app/)
 
 ## ✨ Sections Included
 
-- **Hero Section**: Profile introduction, portrait, quick metrics, and downloadable CV (`assets/Murshid_Resume.pdf`).
-- **Skills & Expertise**: Technical stack (`C#`, `.NET`, `SQL Server`, `HTML5`, `CSS3`, `JavaScript`), developer tools (`Visual Studio`, `SSMS`, `VS Code`, `Git`), certifications (*NPTEL*, *Coursera*), and Work Experience & Education timeline.
-- **Projects**: Filterable showcase of enterprise `.NET` systems built at *Techzera Infologics Pvt Ltd* and academic MCA/BCA projects.
-- **Services**: Custom POS/Billing software, `.NET` backend engineering, legacy code migration, and SQL Server database design.
-- **Contact Us**: Direct phone, email, LinkedIn, GitHub, and interactive Email/WhatsApp message form.
+- **Hero Section**: Professional summary, portrait, quick metrics, availability (*Immediate Joiner*), and downloadable CV (`assets/Murshid_Resume.pdf`).
+- **Technical & Domain Skills**: `C#`, `.NET Framework`, `ASP.NET Core`, `WinForms`, `TypeScript`, `JavaScript`, `HTML`, `CSS`, `Microsoft SQL Server (Local & Cloud Sync)`, `SSMS`, Accounting ERP & POS domain expertise, certifications (*NPTEL DBMS*, *Coursera Cloud Computing*), and Professional Experience & Education timeline.
+- **Projects**: Filterable showcase of production ERP/POS systems delivered at *Techzera Infologics Pvt Ltd* (*Finac*, *FinacPOS*, *DigiMahall*, *Collection Management Desktop App*) alongside web & machine learning projects.
+- **Services**: Accounting ERP & Inventory Systems, POS Billing & WinForms Desktop Apps, Full-Stack .NET & Legacy Maintenance, and SQL Server Architecture & Cloud Sync.
+- **Contact Us**: Privacy-friendly direct Gmail, LinkedIn, GitHub links, and an interactive Contact Form.
