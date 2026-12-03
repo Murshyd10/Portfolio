@@ -168,17 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       // 2. Also fire background email delivery via FormSubmit
-      fetch("https://formsubmit.co/ajax/f2af7f4416463ea57b9e50e2245d9837", {
-        method: "POST",
-        keepalive: true,
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: payload,
-      }).catch(() => {});
-
-      fetch("https://formsubmit.co/ajax/murshyd7@gmail.com", {
+      fetch("https://formsubmit.co/ajax/murshid.choondathodi@gmail.com", {
         method: "POST",
         keepalive: true,
         headers: {
